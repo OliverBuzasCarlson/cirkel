@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100dvh;
+  background: blue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle {
+  height: 100dvh;       
+  aspect-ratio: 1 / 1;  
+  background: yellow;
+  border-radius: 50%;
+}
